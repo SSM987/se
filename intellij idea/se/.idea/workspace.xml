@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="348fec81-c815-433b-aa18-b1013c659c08" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/libraries/sqlite_jdbc_3_46_1_3.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Engeneering_software/Engeneering_software.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Ap/ap" beforeDir="false" afterPath="$PROJECT_DIR$/../Ap/ap" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Book.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/BookManager.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Borrow.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/BorrowManager.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/DB.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Employee.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/EmployeeManager.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/LibrarySystem.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/MenuHandler.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Student.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/StudentManager.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/se.iml" beforeDir="false" afterPath="$PROJECT_DIR$/se.iml" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$/../.." value="main" />
+      </map>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../.." />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;SSM987&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/SSM987/se.git&quot;,
+    &quot;accountId&quot;: &quot;f6207134-d9a1-4fa2-b844-e0cc4cd0c8b7&quot;
+  }
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 2
+}</component>
+  <component name="ProjectId" id="3LewbKddfHpAhMsWrBXuqTyE4iN" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.LibrarySystem.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "git-widget-placeholder": "master",
+    "kotlin-language-version-configured": "true"
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration name="LibrarySystem" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="ap.exercises.FinalProject.LibrarySystem" />
+      <module name="se" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="ap.exercises.FinalProject.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.LibrarySystem" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="348fec81-c815-433b-aa18-b1013c659c08" name="Changes" comment="" />
+      <created>1793827911481</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1793827911481</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State>
+              <option name="FILTERS">
+                <map>
+                  <entry key="branch">
+                    <value>
+                      <list>
+                        <option value="HEAD" />
+                      </list>
+                    </value>
+                  </entry>
+                </map>
+              </option>
+            </State>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
